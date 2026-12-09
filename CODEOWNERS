@@ -1,0 +1,22 @@
+# CODEOWNERS
+
+# Global owners
+* @RasimAghayev
+
+# Documentation
+/docs/ @RasimAghayev
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+
+# Python package
+*.py @RasimAghayev
+requirements.txt @RasimAghayev
+pyproject.toml @RasimAghayev
+
+# CI/CD
+.github/workflows/ @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+
+# Security
+SECURITY.md @RasimAghayev
